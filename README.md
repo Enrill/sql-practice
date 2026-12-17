@@ -14,6 +14,12 @@ LeetCode·HackerRank에서 정답 처리된 SQL(MySQL) 풀이 모음. 문제마�
 
 관련 분석 프로젝트: [olist-analysis](https://github.com/Enrill/olist-analysis) — MySQL로 이커머스 낮은 리뷰 원인 분석
 
+## 수강 이력
+
+| 과정 | 기간 | 진도 | 주요 내용 |
+|---|---|---|---|
+| 데이터리안 SQL 데이터 분석 캠프 \| 실전반 | 2026.05 ~ 2026.06 (4주) | 74강 중 73강 완료 (98%) | 서브쿼리(WHERE·FROM·SELECT절, Correlated), 리텐션 분석(클래식·롤링, 코호트), 퍼널 분석·유입 채널별 전환율, 정규표현식, 윈도우 함수(LEAD/LAG, ROW_NUMBER, Frame), 세션 정의 |
+
 ## LeetCode
 
 | # | 문제 | 난이도 | 사용 개념 | 풀이 |
