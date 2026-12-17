@@ -1,0 +1,14 @@
+-- LeetCode 626. Exchange Seats (Medium)
+-- https://leetcode.com/problems/exchange-seats/
+-- 언어: MySQL · 풀이일: 2026-08-31 · 사용 개념: 윈도우 함수, CASE
+
+SELECT id,
+        CASE 
+            WHEN id % 2 = 1 AND LEAD(student) OVER (ORDER BY id) IS NOT NULL
+                THEN LEAD(student) OVER (ORDER BY id)
+            WHEN id % 2 = 0
+                THEN LAG(student) OVER (ORDER BY id)
+            ELSE student
+        END AS student
+FROM Seat
+ORDER BY id;
