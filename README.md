@@ -8,7 +8,8 @@ LeetCode·HackerRank에서 정답 처리된 SQL(MySQL) 풀이 모음. 문제마�
 |---|---|---|
 | LeetCode | 63 | Easy 41 · Medium 20 · Hard 2 |
 | HackerRank | 13 | Advanced Join 1 · Advanced Select 1 · Aggregation 5 · Basic Join 5 · Basic Select 1 |
-| **합계** | **76** | |
+| **합계 (코드 공개)** | **76** | |
+| solvesql (데이터리안 연습문제) | 33 | 코드 비공개 — 아래 [데이터리안 연습문제](#데이터리안-연습문제-solvesql) 참고 |
 
 **자주 쓴 개념** (풀이 코드 기준 자동 집계): GROUP BY·집계 36 · JOIN 30 · 서브쿼리 22 · HAVING 11 · CASE 10 · 윈도우 함수 9 · 날짜 함수 8 · CTE 7 · UNION 5 · 문자열 함수 3
 
@@ -19,6 +20,19 @@ LeetCode·HackerRank에서 정답 처리된 SQL(MySQL) 풀이 모음. 문제마�
 | 과정 | 기간 | 진도 | 주요 내용 |
 |---|---|---|---|
 | 데이터리안 SQL 데이터 분석 캠프 \| 실전반 | 2026.05 ~ 2026.06 (4주) | 74강 중 73강 완료 (98%) | 서브쿼리(WHERE·FROM·SELECT절, Correlated), 리텐션 분석(클래식·롤링, 코호트), 퍼널 분석·유입 채널별 전환율, 정규표현식, 윈도우 함수(LEAD/LAG, ROW_NUMBER, Frame), 세션 정의 |
+
+## 데이터리안 연습문제 (solvesql)
+
+데이터리안 SQL 캠프 실전반을 들으며 [solvesql](https://solvesql.com)에서 정답 처리한 문제 기록이다. solvesql은 문제와 정답 코드를 외부에 공유하지 못하게 하고 있어서 **풀이 코드는 올리지 않고 통계만 적었다.**
+
+| 항목 | 내용 |
+|---|---|
+| 정답 처리 | 33문제 (2026.03 ~ 2026.06) |
+| 문제 모음 | 데이터리안 캠프 실전반 23 · Advent of SQL 2024 10 · 입문반 2 · 마스터반 1 (한 문제가 여러 모음에 속하기도 함) |
+| 난이도 | Lv.1 5 · Lv.2 7 · Lv.3 4 · Lv.4 10 · Lv.5 7 |
+| 분류 | Aggregate 7 · JOIN·UNION 5 · Subquery·CTE 5 · Window Function 5 · Analytics 4 · CASE·IF 4 · String·Date 3 |
+| 자주 쓴 개념 | GROUP BY·집계 20 · CTE 17 · 서브쿼리 14 · JOIN 10 · 윈도우 함수 10 · 날짜 함수 10 · CASE 8 · HAVING 5 · 문자열 함수 3 · UNION 1 |
+| 다룬 데이터 | GA 이벤트 로그(퍼널·세션), 이커머스 주문(리텐션·카테고리 비율), 대기오염 일별 측정(이동평균·누적합), Olist 주문 등 |
 
 ## LeetCode
 
